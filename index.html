@@ -1,345 +1,171 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Aadarsh Pandey — Developer</title>
-  <meta name="description" content="Aadarsh Pandey (AADI-playz23) is a full-stack and systems developer based in India building KumoCloud, StudyBuddy, and JumboLang." />
+  <title>Aadi — Independent Full-Stack Developer</title>
+  <meta name="description" content="Aadarsh Pandey (AADI-playz23) is an independent full-stack and systems developer from India building KumoCloud, StudyBuddy, and JumboLang." />
   <meta name="author" content="Aadarsh Pandey" />
   <meta name="robots" content="index, follow" />
 
-  <meta property="og:title" content="Aadarsh Pandey — Developer" />
-  <meta property="og:description" content="Full-stack and systems developer based in India. Creator of KumoCloud, StudyBuddy, and JumboLang." />
+  <meta property="og:title" content="Aadi — Independent Full-Stack Developer" />
+  <meta property="og:description" content="Independent full-stack and systems developer based in India. Creator of KumoCloud, StudyBuddy, and JumboLang." />
   <meta property="og:type" content="profile" />
   <meta property="og:url" content="https://aadi-playz23.github.io" />
-
   <link rel="canonical" href="https://aadi-playz23.github.io" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script id="tailwind-config">
+/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'light-primary': '#104331',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2B5B47',
+        'light-on-primary-container': '#9ED1B7',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#5D2E2C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#784442',
+        'light-on-tertiary-container': '#FBB5B1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF6',
+        'light-on-background': '#191C1A',
+        'light-surface': '#F9FAF6',
+        'light-surface-dim': '#D9DAD7',
+        'light-surface-bright': '#F9FAF6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F0',
+        'light-surface-container': '#EDEEEB',
+        'light-surface-container-high': '#E7E9E5',
+        'light-surface-container-highest': '#E2E3DF',
+        'light-on-surface': '#191C1A',
+        'light-surface-variant': '#DCE5DE',
+        'light-on-surface-variant': '#404944',
+        'light-outline': '#717973',
+        'light-outline-variant': '#C0C9C2',
+        'light-inverse-surface': '#2E312F',
+        'light-inverse-on-surface': '#F0F1EE',
+        'light-inverse-primary': '#9FD2B8',
+        'dark-primary': '#9FD2B8',
+        'dark-on-primary': '#013826',
+        'dark-primary-container': '#2B5B47',
+        'dark-on-primary-container': '#9ED1B7',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FBB5B1',
+        'dark-on-tertiary': '#4F2322',
+        'dark-tertiary-container': '#784442',
+        'dark-on-tertiary-container': '#FBB5B1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111412',
+        'dark-on-background': '#E2E3DF',
+        'dark-surface': '#111412',
+        'dark-surface-dim': '#111412',
+        'dark-surface-bright': '#373A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#191C1A',
+        'dark-surface-container': '#1D201E',
+        'dark-surface-container-high': '#282B29',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3DF',
+        'dark-surface-variant': '#404944',
+        'dark-on-surface-variant': '#C0C9C2',
+        'dark-outline': '#8A938D',
+        'dark-outline-variant': '#404944',
+        'dark-inverse-surface': '#E2E3DF',
+        'dark-inverse-on-surface': '#2E312F',
+        'dark-inverse-primary': '#386753',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '6px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
   <style>
-    :root {
-      --bg: #0c0d0f;
-      --surface: #131518;
-      --border: #23262b;
-      --border-hover: #3a3f47;
-      --text: #eceef1;
-      --text-secondary: #9aa0a8;
-      --text-muted: #686e77;
-      --accent: #e2e6ec;
-      --status: #34d399;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-    }
-
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #fafafa;
-        --surface: #ffffff;
-        --border: #e5e7eb;
-        --border-hover: #c4c9d1;
-        --text: #111315;
-        --text-secondary: #4b5563;
-        --text-muted: #6b7280;
-        --accent: #111315;
-        --status: #10b981;
-      }
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-    }
-
-    .page {
-      max-width: 680px;
-      margin: 0 auto;
-      padding: 72px 24px 64px;
-    }
-
-    /* Header */
-    header {
-      padding-bottom: 40px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .identity {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-size: 1.5rem;
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      color: var(--text);
-    }
-
-    .handle {
-      font-family: var(--font-mono);
-      font-size: 12.5px;
-      color: var(--text-muted);
-    }
-
-    .bio {
-      color: var(--text-secondary);
-      max-width: 60ch;
-      margin-bottom: 20px;
-    }
-
-    .bio strong {
-      color: var(--text);
-      font-weight: 500;
-    }
-
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .meta-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--status);
-    }
-
-    /* Sections */
-    section {
-      padding: 40px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .section-title {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
-      margin-bottom: 24px;
-    }
-
-    /* Projects */
-    .projects {
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
-
-    .project {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .project-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .project-title {
-      font-size: 15.5px;
-      font-weight: 500;
-      color: var(--text);
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .project-title:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    .project-links {
-      display: inline-flex;
-      gap: 14px;
-      font-family: var(--font-mono);
-      font-size: 12px;
-    }
-
-    .project-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-
-    .project-links a:hover {
-      color: var(--text);
-    }
-
-    .project-desc {
-      color: var(--text-secondary);
-      font-size: 14px;
-      max-width: 62ch;
-    }
-
-    .project-stack {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    /* Stack Table */
-    .stack-grid {
-      display: grid;
-      grid-template-columns: 150px 1fr;
-      row-gap: 12px;
-      column-gap: 20px;
-      font-size: 14px;
-    }
-
-    .stack-label {
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-muted);
-      padding-top: 2px;
-    }
-
-    .stack-value {
-      color: var(--text-secondary);
-    }
-
-    /* Contact / Links */
-    .links-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .link-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 12px 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      text-decoration: none;
-      color: var(--text);
-      transition: border-color 0.15s ease;
-    }
-
-    .link-row:hover {
-      border-color: var(--border-hover);
-    }
-
-    .link-left {
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-    }
-
-    .link-name {
-      font-size: 13.5px;
-      font-weight: 500;
-      color: var(--text);
-    }
-
-    .link-handle {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-muted);
-      white-space: nowrap;
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
       overflow: hidden;
-      text-overflow: ellipsis;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
     }
-
-    .arrow {
-      font-family: var(--font-mono);
-      font-size: 13px;
-      color: var(--text-muted);
-      flex-shrink: 0;
-      transition: transform 0.15s ease, color 0.15s ease;
-    }
-
-    .link-row:hover .arrow {
-      color: var(--text);
-      transform: translate(2px, -2px);
-    }
-
-    /* Footer */
-    footer {
-      padding-top: 32px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    footer a {
-      color: var(--text-muted);
-      text-decoration: none;
-    }
-
-    footer a:hover {
-      color: var(--text);
-    }
-
-    @media (max-width: 560px) {
-      .page {
-        padding: 48px 20px 48px;
-      }
-
-      .stack-grid {
-        grid-template-columns: 1fr;
-        row-gap: 4px;
-      }
-
-      .stack-label {
-        margin-top: 10px;
-      }
-
-      .stack-label:first-child {
-        margin-top: 0;
-      }
-
-      .links-grid {
-        grid-template-columns: 1fr;
-      }
-    }
+    [hidden] { display: none !important; }
   </style>
 
   <script type="application/ld+json">
@@ -352,16 +178,12 @@
     "email": "mailto:aadarshpandey1012@gmail.com",
     "sameAs": [
       "https://github.com/AADI-playz23",
-      "https://www.linkedin.com/in/aadi-undefined-2b3a533a7",
       "https://www.instagram.com/aadi.builds_devx",
+      "https://www.linkedin.com/in/aadi-undefined-2b3a533a7",
       "https://www.kaggle.com/aadarshpandey",
       "https://kumocloud.me"
     ],
-    "jobTitle": "Full-Stack and Systems Developer",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "KumoCloud"
-    },
+    "jobTitle": "Independent Full-Stack Developer",
     "address": {
       "@type": "PostalAddress",
       "addressCountry": "IN"
@@ -369,158 +191,327 @@
   }
   </script>
 </head>
-<body>
-  <main class="page">
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
 
-    <header>
-      <div class="identity">
-        <h1>Aadarsh Pandey</h1>
-        <span class="handle">@AADI-playz23</span>
-      </div>
-      <p class="bio">
-        Full-stack and systems developer based in India. I build <strong>cloud infrastructure</strong>,
-        <strong>cross-platform applications</strong>, and <strong>developer tools</strong>—with a focus
-        on shipping reliable software on lean, zero-budget architectures.
-      </p>
-      <div class="meta-row">
-        <span class="meta-item"><span class="dot" aria-hidden="true"></span>Building KumoCloud &amp; StudyBuddy</span>
-        <span class="meta-item">India</span>
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm group shrink-0">
+          <span class="w-2.5 h-2.5 bg-light-primary rounded-sm inline-block"></span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Aadi</span>
+          <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">/ devx</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-gutter-md sm:gap-gutter-xl">
+          <a href="#story" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Story</a>
+          <a href="#builds" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Builds</a>
+          <a href="#toolkit" class="hidden sm:inline font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Toolkit</a>
+          <a href="#connect" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Connect</span>
+          </a>
+        </nav>
       </div>
     </header>
 
-    <section aria-labelledby="work-heading">
-      <h2 id="work-heading" class="section-title">Selected Work</h2>
-      <div class="projects">
+    <main id="top" class="flex-1">
+      <!-- Full-Bleed Calm Header Band -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-lg items-center">
+          <div class="col-span-12 md:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-variant text-light-on-surface-variant border border-light-outline-variant rounded">
+                <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">terminal</span>
+                <span class="font-label text-label-md" data-design-text-token="label-md">Independent Full-Stack Developer</span>
+              </span>
+            </div>
 
-        <article class="project">
-          <div class="project-head">
-            <a class="project-title" href="https://kumocloud.me" target="_blank" rel="noopener">KumoCloud</a>
-            <div class="project-links">
-              <a href="https://kumocloud.me" target="_blank" rel="noopener">kumocloud.me ↗</a>
-              <a href="https://github.com/AADI-playz23/KumoCloud-Host" target="_blank" rel="noopener">Source ↗</a>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+              Hey, I&#39;m Aadi. I build web software from scratch.
+            </h1>
+
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              I work independently across the stack—designing interfaces, wiring up APIs, and experimenting with local AI workflows. This is my corner of the web to share what I&#39;m building and how I work.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="https://github.com/AADI-playz23" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">GitHub · @AADI-playz23</span>
+              </a>
+
+              <a href="https://instagram.com/aadi.builds_devx" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Instagram · @aadi.builds_devx</span>
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">arrow_outward</span>
+              </a>
             </div>
           </div>
-          <p class="project-desc">
-            Multi-service free cloud hosting platform offering VPS, DevBox workstations, static web hosting, serverless functions, blob storage, and realtime channels on a daily credit model.
-          </p>
-          <p class="project-stack">Go · Rust · Cloudflare Workers &amp; D1 · Upstash Redis · Tailwind CSS</p>
-        </article>
 
-        <article class="project">
-          <div class="project-head">
-            <a class="project-title" href="https://aadi-playz23.github.io/study-app/" target="_blank" rel="noopener">StudyBuddy</a>
-            <div class="project-links">
-              <a href="https://aadi-playz23.github.io/study-app/" target="_blank" rel="noopener">Web App ↗</a>
-              <a href="https://github.com/AADI-playz23/study-app" target="_blank" rel="noopener">Source ↗</a>
+          <div class="col-span-12 md:col-span-5">
+            <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm">
+              <div class="overflow-hidden rounded-sm aspect-[4/5] bg-light-surface-container relative flex items-center justify-center">
+                <img
+                  id="profile-photo"
+                  src="./profile.jpg"
+                  alt="Aadarsh Pandey"
+                  class="w-full h-full object-cover"
+                />
+                <div id="profile-fallback" hidden class="absolute inset-0 flex flex-col items-center justify-center gap-gutter-sm p-gutter-lg text-center bg-light-surface-variant">
+                  <span class="font-display text-headline-lg text-light-primary">AP</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant">Upload profile.jpg to this repo</span>
+                </div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story Section -->
+      <section id="story" class="bg-light-surface border-b border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-lg items-start">
+          <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Story</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Started in Class 8. Building forward in Class 10.
+            </h2>
+          </div>
+
+          <div class="col-span-12 md:col-span-8 flex flex-col gap-gutter-lg">
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              I started my coding journey back in Class 8 out of curiosity for how websites, servers, and software actually work under the hood. What began as small experiments quickly grew into building real projects from scratch.
+            </p>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              I&#39;m currently in Class 10, balancing school while continuing to ship full-stack apps, cloud tools, and new ideas—always learning more and moving forward with every build.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-xs">
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Class 8</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Started Out</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Wrote my first lines of code and started learning how to build software independently.
+                </p>
+              </div>
+
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Class 10</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Where I Am Now</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Shipping full-stack web apps, cloud infrastructure, and AI tools alongside my studies.
+                </p>
+              </div>
+
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Forward</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">What&#39;s Next</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                  Going deeper into systems engineering and pushing every project further than the last.
+                </p>
+              </div>
             </div>
           </div>
-          <p class="project-desc">
-            Offline-first, ad-free CBSE Class 10 learning platform across Android, Windows, and Web, featuring automated midnight IST quiz generation via GitHub Actions and Cloudflare D1 leaderboards.
-          </p>
-          <p class="project-stack">Angular · Android · Python · Cloudflare D1 · GitHub Actions</p>
-        </article>
+        </div>
+      </section>
 
-        <article class="project">
-          <div class="project-head">
-            <a class="project-title" href="https://github.com/AADI-playz23/JumboLang" target="_blank" rel="noopener">JumboLang</a>
-            <div class="project-links">
-              <a href="https://github.com/AADI-playz23/JumboLang" target="_blank" rel="noopener">Source ↗</a>
+      <!-- Builds Section -->
+      <section id="builds" class="bg-light-surface-container-low border-b border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Builds</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Selected Projects
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">KumoCloud</h3>
+                  <div class="flex items-center gap-gutter-md font-label text-label-md">
+                    <a href="https://kumocloud.me" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline">Live ↗</a>
+                    <a href="https://github.com/AADI-playz23/KumoCloud-Host" target="_blank" rel="noopener noreferrer" class="text-light-on-surface-variant hover:text-light-primary">Source ↗</a>
+                  </div>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Multi-service free cloud hosting platform offering VPS, DevBox workstations, web hosting, serverless functions, blob storage, and realtime channels on a daily credit model.
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                Go · Rust · Cloudflare Workers &amp; D1 · Upstash Redis · Tailwind CSS
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">StudyBuddy</h3>
+                  <div class="flex items-center gap-gutter-md font-label text-label-md">
+                    <a href="https://aadi-playz23.github.io/study-app/" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline">Web App ↗</a>
+                    <a href="https://github.com/AADI-playz23/study-app" target="_blank" rel="noopener noreferrer" class="text-light-on-surface-variant hover:text-light-primary">Source ↗</a>
+                  </div>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Offline-first, zero-ads CBSE Class 10 learning platform across Android, Windows, and Web with automated midnight IST quiz generation via GitHub Actions and Cloudflare D1 leaderboards.
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                Angular · Android · Python · Cloudflare D1 · GitHub Actions
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">JumboLang</h3>
+                  <div class="flex items-center gap-gutter-md font-label text-label-md">
+                    <a href="https://github.com/AADI-playz23/JumboLang" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline">Source ↗</a>
+                  </div>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Custom systems programming language powered by a C++ virtual machine with built-in language primitives for AI calls, HTTP, and data fetching.
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                C++ · GitHub Actions
+              </p>
+            </article>
+
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Absora Desktop Agent</h3>
+                  <div class="flex items-center gap-gutter-md font-label text-label-md">
+                    <a href="https://github.com/AADI-playz23/ABSORA-Desktop-Agent" target="_blank" rel="noopener noreferrer" class="text-light-primary hover:underline">Source ↗</a>
+                  </div>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Multi-agent desktop assistant combining a Gemini coordinator with specialized Groq sub-agents for code, math, writing, and search workflows.
+                </p>
+              </div>
+              <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">
+                Python · Gemini API · Groq
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Toolkit Section -->
+      <section id="toolkit" class="bg-light-surface border-b border-light-outline-variant py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-lg items-start">
+          <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Toolkit</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              What I Build With
+            </h2>
+          </div>
+
+          <div class="col-span-12 md:col-span-8 flex flex-col divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+            <div class="py-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm">
+              <div class="sm:col-span-4 font-label text-label-md text-light-primary">Languages</div>
+              <div class="sm:col-span-8 font-body text-body-md text-light-on-surface-variant">Go, Rust, Python, C++, TypeScript, JavaScript, PHP, HTML, CSS</div>
+            </div>
+            <div class="py-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm">
+              <div class="sm:col-span-4 font-label text-label-md text-light-primary">Frameworks</div>
+              <div class="sm:col-span-8 font-body text-body-md text-light-on-surface-variant">Angular, Next.js, React, Node.js, Tailwind CSS</div>
+            </div>
+            <div class="py-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-sm">
+              <div class="sm:col-span-4 font-label text-label-md text-light-primary">Infrastructure</div>
+              <div class="sm:col-span-8 font-body text-body-md text-light-on-surface-variant">Cloudflare (Workers, Pages, D1, Tunnels), Upstash Redis, Render, Vercel, GitHub Actions, SQLite, MySQL</div>
             </div>
           </div>
-          <p class="project-desc">
-            Custom systems programming language powered by a C++ virtual machine with native language primitives for AI calls, HTTP, and data fetching.
-          </p>
-          <p class="project-stack">C++ · GitHub Actions</p>
-        </article>
+        </div>
+      </section>
 
-        <article class="project">
-          <div class="project-head">
-            <a class="project-title" href="https://github.com/AADI-playz23/ABSORA-Desktop-Agent" target="_blank" rel="noopener">Absora Desktop Agent</a>
-            <div class="project-links">
-              <a href="https://github.com/AADI-playz23/ABSORA-Desktop-Agent" target="_blank" rel="noopener">Source ↗</a>
-            </div>
+      <!-- Connect Section -->
+      <section id="connect" class="bg-light-surface-container-low py-section-sm md:py-section-lg">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Connect</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Find Me Online
+            </h2>
           </div>
-          <p class="project-desc">
-            Multi-agent desktop assistant combining a Gemini coordinator with specialized Groq sub-agents for code, math, writing, and search workflows.
-          </p>
-          <p class="project-stack">Python · Gemini API · Groq</p>
-        </article>
 
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+            <a href="https://github.com/AADI-playz23" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">GitHub</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">@AADI-playz23</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">code</span>
+            </a>
+
+            <a href="https://instagram.com/aadi.builds_devx" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Instagram</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">@aadi.builds_devx</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/aadi-undefined-2b3a533a7" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">LinkedIn</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">Aadarsh Pandey</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="https://www.kaggle.com/aadarshpandey" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Kaggle</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">@aadarshpandey</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="https://kumocloud.me" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">KumoCloud</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">kumocloud.me</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">cloud</span>
+            </a>
+
+            <a href="mailto:aadarshpandey1012@gmail.com" class="inline-flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:bg-light-surface transition-colors duration-state-change ease-state-change">
+              <span class="flex flex-col min-w-0">
+                <span class="font-body text-label-lg" data-design-text-token="label-lg">Email</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant truncate" data-design-text-token="label-sm">aadarshpandey1012@gmail.com</span>
+              </span>
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">mail</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md font-label text-label-sm text-light-on-surface-variant">
+        <span>© 2026 Aadarsh Pandey</span>
+        <a href="https://github.com/AADI-playz23" target="_blank" rel="noopener noreferrer" class="hover:text-light-primary transition-colors duration-state-change ease-state-change">github.com/AADI-playz23</a>
       </div>
-    </section>
-
-    <section aria-labelledby="stack-heading">
-      <h2 id="stack-heading" class="section-title">Technical Stack</h2>
-      <div class="stack-grid">
-        <div class="stack-label">Languages</div>
-        <div class="stack-value">Go, Rust, Python, C++, TypeScript, JavaScript, PHP, HTML, CSS</div>
-
-        <div class="stack-label">Frameworks</div>
-        <div class="stack-value">Angular, Next.js, React, Node.js, Tailwind CSS</div>
-
-        <div class="stack-label">Infrastructure</div>
-        <div class="stack-value">Cloudflare (Workers, Pages, D1, Tunnels), Upstash Redis, Render, Vercel, GitHub Actions, SQLite, MySQL</div>
-      </div>
-    </section>
-
-    <section aria-labelledby="contact-heading">
-      <h2 id="contact-heading" class="section-title">Links &amp; Contact</h2>
-      <div class="links-grid">
-        <a class="link-row" href="https://github.com/AADI-playz23" target="_blank" rel="noopener">
-          <span class="link-left">
-            <span class="link-name">GitHub</span>
-            <span class="link-handle">AADI-playz23</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="link-row" href="https://kumocloud.me" target="_blank" rel="noopener">
-          <span class="link-left">
-            <span class="link-name">KumoCloud</span>
-            <span class="link-handle">kumocloud.me</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="link-row" href="https://www.linkedin.com/in/aadi-undefined-2b3a533a7" target="_blank" rel="noopener">
-          <span class="link-left">
-            <span class="link-name">LinkedIn</span>
-            <span class="link-handle">Aadarsh Pandey</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="link-row" href="https://www.instagram.com/aadi.builds_devx" target="_blank" rel="noopener">
-          <span class="link-left">
-            <span class="link-name">Instagram</span>
-            <span class="link-handle">@aadi.builds_devx</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="link-row" href="https://www.kaggle.com/aadarshpandey" target="_blank" rel="noopener">
-          <span class="link-left">
-            <span class="link-name">Kaggle</span>
-            <span class="link-handle">aadarshpandey</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="link-row" href="mailto:aadarshpandey1012@gmail.com">
-          <span class="link-left">
-            <span class="link-name">Email</span>
-            <span class="link-handle">aadarshpandey1012@gmail.com</span>
-          </span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-      </div>
-    </section>
-
-    <footer>
-      <span>© 2026 Aadarsh Pandey</span>
-      <a href="https://github.com/AADI-playz23" target="_blank" rel="noopener">github.com/AADI-playz23</a>
     </footer>
 
-  </main>
+  </div>
+
+  <script>
+    (function () {
+      const img = document.getElementById('profile-photo');
+      const fallback = document.getElementById('profile-fallback');
+      if (img && fallback) {
+        const showFallback = () => {
+          img.hidden = true;
+          fallback.hidden = false;
+        };
+        img.addEventListener('error', showFallback);
+        if (img.complete && img.naturalWidth === 0) {
+          showFallback();
+        }
+      }
+    })();
+  </script>
 </body>
 </html>
